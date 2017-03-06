@@ -2,7 +2,7 @@
 ## Weekly progress
 ### Week 1 (March 07 - 13, 2017)
 - Completed the setting up of Github repository for this project.
+- Consult the course instructor for induction.
 
 (To be done)
-- Consult the course instructor for induction.
-- Send mail to authors of the paper requesting for ns-2 code.
+- Obtain algorithm by reading the paper.
